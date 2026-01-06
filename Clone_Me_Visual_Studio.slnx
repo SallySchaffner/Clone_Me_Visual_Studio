@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Clone_Me_Visual_Studio/Clone_Me_Visual_Studio.vcxproj" />
+</Solution>
